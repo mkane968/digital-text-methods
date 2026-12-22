@@ -12,4 +12,4 @@ Both the materials of the NMBSC and PLPR are third party, public corpus resource
 
 NMBSC: https://nmfronteracorpus.com/corpus-data/
 
-PLPR: https://plpr.uh.edu/s/en/literature
+PLPR: [https://plpr.uh.edu/s/en/literature](https://plpr.uh.edu/s/en/literature)
