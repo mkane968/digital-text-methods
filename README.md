@@ -1,7 +1,9 @@
 # "A Computational Investigation of Literary Modernism" Repository Branch
 
 The purpose of this research project is to investigate whether computational literary analysis methods can reveal a consistency within a corpus that aligns with an established literary era. I created a corpus based on Alison Parish's "A Gutenberg Poetry Corpus":
+
 https://github.com/aparrish/gutenberg-poetry-corpus   
+
 I filtered this corpus for authors born after 1875 to create a broad collection of modernist-era poetry. I cleaned the phrase "All Rights Reserved" from this corpus, removed some coauthored titles, and cut out 6 titles inappropriate for my analysis:
 - 7928, Elizabeth Atkins,	"The Poet's Poet: essays on the character and mission of the poet as interpreted in English verse of the last one hundred and fifty years"
 -	10140, Donald Lemen Clark, "Rhetoric and Poetry in the Renaissance\A Study of Rhetorical Terms in English Renaissance Literary Criticism"
