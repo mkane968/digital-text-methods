@@ -1,4 +1,4 @@
-# Digital Text Methods
+# "A Computational Investigation of Literary Modernism" Repository Branch
 
 This repository contains coding tutorials and sample materials for **ENG 3121/6122: Digital Text Methods** at Seton Hall University. Tutorials will be added throughout **Fall 2026** and are designed to introduce students to computational approaches to literary and textual analysis using Python and Google Colab.
 
