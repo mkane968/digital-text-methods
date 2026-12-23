@@ -21,4 +21,4 @@ I use topic modeling, stylometry, and word frequency analysis to interpret these
 All of this can be founded treated in greater detail in my research paper in the "deignan_final_project_files" folder: 
 *"Thomas Deignan ENGL6122 Final Paper.docx"*
 
-**All results can be replicated by following the notebooks in the "deignan_final_project_notebooks" folder. All necessary files to upload can be found in the "deignan_final_project_files." Which files to use are clearly identified in the notebooks. Furthermore, all necessary Python dependencies and imports are contained within the notebooks.**
+**All results can be found and/or replicated in the notebooks in the "deignan_final_project_notebooks" folder. All necessary files to upload can be found in the "deignan_final_project_files." Which files to use are clearly identified in the notebooks. Furthermore, all necessary Python dependencies and imports are contained within the notebooks.**
