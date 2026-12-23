@@ -15,7 +15,10 @@ I filtered this corpus for authors born after 1875 to create a broad collection 
 For analysis, I split my overall corpus into two subcorpora:
 - MC: More canonical poets (Two or more publications in this selection from Project Gutenberg)
 - LC: Less canonical poets (Only one publication in this selection from Project Gutenberg )
+
 I use topic modeling, stylometry, and word frequency analysis to interpret these corpora. Overall, I argue that, while certain intriguing overlaps exist, my results show no convincing cohesion that would justify the scholarly portrait of literary modernism.
+
 All of this can be founded treated with greater detail in my research paper in the "deignan_final_project_files" folder: 
-"Thomas Deignan ENGL6122 Final Paper.docx"
-*All results can be replicated by following the notebooks in the "deignan_final_project_notebooks" folder. All necessary files to upload can be found in the "deignan_final_project_files." Which files to use are clearly identified in the notebooks. Furthermore, all necessary Python dependencies and imports are contained within the notebooks.* 
+*"Thomas Deignan ENGL6122 Final Paper.docx"*
+
+**All results can be replicated by following the notebooks in the "deignan_final_project_notebooks" folder. All necessary files to upload can be found in the "deignan_final_project_files." Which files to use are clearly identified in the notebooks. Furthermore, all necessary Python dependencies and imports are contained within the notebooks.**
